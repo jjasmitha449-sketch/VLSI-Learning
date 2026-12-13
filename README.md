@@ -1,6 +1,7 @@
 # VLSI-Learning
 
 ## About Me
+
 I am an Electronics and Communication Engineering student interested in VLSI and Semiconductor Technology.
 \# Useful Git Commands
 
@@ -16,13 +17,15 @@ Checks the installed Git version.
 
 Creates a new Git repository.
 ## Learning Objectives
-- Understand semiconductor fundamentals.
-- Learn Digital Electronics.
-- Study Verilog HDL.
-- Understand CMOS Technology.
+
+* Understand semiconductor fundamentals.
+* Learn Digital Electronics.
+* Study Verilog HDL.
+* Understand CMOS Technology.
 
 
 ## My Goal
+<<<<<<< HEAD
 Learn. Design. Innovate.
 
 \## 3. git status
@@ -82,3 +85,9 @@ Downloads and integrates remote changes.
 \## 12. git merge branch-name
 
 Combines another branch into the current branch.
+
+Learn. Design. Innovate.
+
+VLSI-Learning
+
+Introduction
